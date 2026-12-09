@@ -36,7 +36,7 @@ public class JobWS {
 
 			resultado = jobServImp.mostrar(idJob);
 		} catch (Exception e) {
-
+			//me salia error con el return new ResponseEnttity<String();
 			System.err.println("Error al mostrar trabajo: " + e.getMessage());
 		}
 
